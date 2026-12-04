@@ -22,7 +22,7 @@ public class MenuService {
         addMenuItem(new MenuItem(null, "Idli", "Rice Idli", 20));
         addMenuItem(new MenuItem(null, "Masala Doosae", "Masala Doosae", 60));
     }
-
+    
     public MenuItem addMenuItem(MenuItem menuItem) {
         menuItem.setId(idCounter.getAndIncrement());
         menuItems.put(menuItem.getId(), menuItem);
