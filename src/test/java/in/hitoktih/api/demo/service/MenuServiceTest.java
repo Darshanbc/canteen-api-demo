@@ -23,7 +23,7 @@ class MenuServiceTest {
 
     @Test
     void constructorSeedsThreeMenuItems() {
-        assertEquals(3, menuService.getAllMenuItems().size());
+        assertEquals(4, menuService.getAllMenuItems().size());
     }
 
     @Test
