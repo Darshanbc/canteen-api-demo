@@ -14,7 +14,7 @@ public class MenuService {
 
     private final Map<Long, MenuItem> menuItems = new HashMap<>();
     private final AtomicLong idCounter = new AtomicLong(1);
-
+// Team 01 feature simulation: prepare the starter menu for the canteen.
     public MenuService() {
         // Seed a few sample menu items
         addMenuItem(new MenuItem(null, "Poori", "Poori", 40));
@@ -51,3 +51,4 @@ public class MenuService {
         return menuItems.remove(id) != null;
     }
 }
+//creating beverages
